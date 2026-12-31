@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+
+<head>
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-129139358-1">
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "UA-129139358-1");
+
+    import AOS from "aos";
+    import "aos/dist/aos.css";
+
+    // init AOS animation
+    window.addEventListener("load", () => {
+      AOS.init({
+        duration: 1000,
+        offset: 100,
+      });
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+      setTimeout(function () { AOS.refresh(); }, 500);
+    });
+
+  </script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kim Huynh</title>
+
+  <link rel="stylesheet" href="style copy.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700" rel="stylesheet" />
+
+  <link rel="shortcut icon" type="image/x-icon" href="/logo.ico" />
+  <!-- <link rel="icon" href="/favicon.ico?v=2" /> -->
+  <link rel="icon" href="/logo.ico" />
+</head>
+
+<body>
+
+  <div id="all-the-top-stuff">
+    <div class="navigation">
+      <div class="nav-button float"><a href="/#work/">Work</a></div>
+      <div class="nav-button float"><a id="non-select" href="/play/">Play</a></div>
+      <div class="nav-button float"><a id="non-select" href="/about-me/">About</a></div>
+      <div class="nav-button float">
+        <a id="non-select" class="last-nav" href="https://goo.gl/7mjuQz" target="_blank">Resume</a>
+      </div>
+    </div>
+
+    <div class="logo">
+      <a href="/"><img src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/logo.svg" alt="Kim Huynh"></a>
+    </div>
+
+    <!-- LOGO WITH NAME ON HOVER -->
+    <!-- <ul id="side-menu" class="logo">
+      <li>
+        <i><a href="/"><img src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/logo.svg" alt="Kim Huynh"></a></i>
+      </li>
+      <li>
+        <div class="side-menu__label"><a href="/">Kim Huynh</a></div>
+      </li>
+    </ul> -->
+
+    <div class="header">
+      <img class="hero fadein" src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/aboutme.png">
+    </div>
+
+    <div class="headline">
+      <div class="wrapper">
+        <div class="extra-light figma-2" data-aos="fade-down" id="first" style="color: #E18490; font-size: 21.684px;">
+          ABOUT ME</div>
+      </div>
+      <div data-aos="fade-down" class="headline-2" id="figma">Hi! I’m a product <br />designer at Facebook,<br /> based
+        in the Bay Area.</div>
+      <div data-aos="fade-down" data-aos-delay="500" class="headline-2" id="bio"> In college, I studied compsci &
+        economics at Duke, but I’ve always been a creative at heart. My childhood was full of
+        writing, doodling, & gaming, and I’m so happy I get to bring so many elements of them together in design!
+        <br><br>
+        When I’m not in my Figma files or doodling, you can find me chomping on dessert, hoarding Chrome tabs, playing
+        Final
+        Fantasy XIV, & sending lots and lots of stickers in chat.
+        <a href="mailto:kimberly.b.huynh@gmail.com" class="row-dropme float-2">Drop me a line!
+          <div style="display:inline-block;" class="new-arrow"><img style="margin-left: 4px; width: 70%;"
+              src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/new%20arrow.svg"></div>
+        </a>
+        <!-- <a href="mailto: kimberly.b.huynh@gmail.com" style="color:#E18490; text-decoration: none; font-family: 'Kollektif-Bold'; -webkit-text-stroke: 0.1px white;" class="float-3"><span
+        style="position: relative;">Drop me a line!</span> <div style="display:inline-block;" class="new-arrow"><img style="margin-left: 2px; width: 80%;"
+            src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/new%20arrow.svg"></div></a> -->
+
+        <br /><br />
+
+        <div style="padding-top: 12px;"><a href="mailto:kimberly.b.huynh@gmail.com" class="float-3"><img
+              src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/mail.png" style="display:inline-block; padding-right: 25px;"></a>
+          <a class="float-3" href="https://www.linkedin.com/in/kimberly-b-huynh/"><img src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/linkedin.png"
+              style="display:inline-block"></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="half-row-2">
+      <div class="column-33" data-aos="fade-down">
+        <div>
+          <div class="subheader-33">DESIGN SKILLS</div>
+          <div class="header-33">What I can do</div>
+          <div class="body-33">
+            <span class="sparkle-bullet">✦</span>Designing and prototyping in Figma <br>
+            <span class="sparkle-bullet">✦</span>Html, css, and js<br>
+            <span class="sparkle-bullet">✦</span>& a lil branding and illustration
+          </div>
+        </div>
+      </div>
+
+      <div class="column-33" data-aos="fade-down" data-aos-delay="200">
+        <div>
+          <div class="subheader-33">ART, BOOKS, GAMES, & MORE</div>
+          <div class="header-33">What I’m up to</div>
+          <div class="body-33">
+            <span class="sparkle-bullet">✦</span>Reading <a class="float-2" id="hayao"
+              href="https://www.amazon.com/Hayao-Miyazaki/dp/1942884818"><span
+                style="font-family: 'Kollektif-BoldItalic';">Hayao Miyazaki</span></a><br>
+            <span class="sparkle-bullet">✦</span>Doodling through my art backlog <br>
+            <span class="sparkle-bullet">✦</span>Leveling Final Fantasy XIV alt jobs to 90
+          </div>
+        </div>
+      </div>
+
+
+      <div class="column-33" data-aos="fade-down" data-aos-delay="200" style="margin-right: 0;">
+        <div>
+          <div class="subheader-33">EVERYTHING ELSE</div>
+          <div class="header-33">What I love</div>
+          <div class="body-33">
+            <span class="sparkle-bullet">✦</span>Matcha & hojicha lattes<br>
+            <span class="sparkle-bullet">✦</span>Desserts shaped like cute animals<br>
+            <span class="sparkle-bullet">✦</span>Collecting artbooks<br>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div><button class="float-3 scroll-top"><img src="https://raw.githubusercontent.com/kimhwins/about-me/master/images/top.svg"></button></div>
+
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+
+      AOS.init();
+      AOS.init({
+        // Global settings:
+        disable: false, // accepts following values: 'phone', 'tablet', 'mobile', boolean, expression or function
+        startEvent: 'DOMContentLoaded', // name of the event dispatched on the document, that AOS should initialize on
+        initClassName: 'aos-init', // class applied after initialization
+        animatedClassName: 'aos-animate', // class applied on animation
+        useClassNames: false, // if true, will add content of `data-aos` as classes on scroll
+        disableMutationObserver: false, // disables automatic mutations' detections (advanced)
+        debounceDelay: 50, // the delay on debounce used while resizing window (advanced)
+        throttleDelay: 99, // the delay on throttle used while scrolling the page (advanced)
+
+
+        // Settings that can be overridden on per-element basis, by `data-aos-*` attributes:
+        offset: 80, // offset (in px) from the original trigger point
+        delay: 0, // values from 0 to 3000, with step 50ms
+        duration: 1250, // values from 0 to 3000, with step 50ms
+        easing: 'ease', // default easing for AOS animations
+        once: false, // whether animation should happen only once - while scrolling down
+        mirror: false, // whether elements should animate out while scrolling past them
+        anchorPlacement: 'top-bottom', // defines which position of the element regarding to window should trigger the animation
+      });
+      var myVar;
+
+      function myFunction() {
+        myVar = setTimeout(showPage, 3000);
+      }
+
+      function showPage() {
+        document.getElementById("loader").style.display = "none";
+        document.getElementById("myDiv").style.display = "block";
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        setTimeout(function () { AOS.refresh(); }, 500);
+      });
+
+
+
+
+      // // Get the button:
+      //   let mybutton = document.getElementByClassName("scroll-top");
+
+      //   // When the user scrolls down 20px from the top of the document, show the button
+      //   window.onscroll = function () { scrollFunction() };
+
+      //   function scrollFunction() {
+      //     if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+      //       mybutton.style.display = "block";
+      //     } else {
+      //       mybutton.style.display = "none";
+      //     }
+      //   }
+
+      //   // When the user clicks on the button, scroll to the top of the document
+      //   function topFunction() {
+      //     document.body.scrollTop = 0; // For Safari
+      //     document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+      //   }
+
+
+
+
+
+
+      // // We select the element we want to target
+      //   var target = document.querySelector(".scroll-top-container");
+
+      //   var scrollToTopBtn = document.querySelector(".scroll-top");
+      //   var rootElement = document.documentElement;
+
+      //   // Next we want to create a function that will be called when that element is intersected
+      //   function callback(entries, observer) {
+      //     // The callback will return an array of entries, even if you are only observing a single item
+      //     entries.forEach((entry) => {
+      //       if (entry.isIntersecting) {
+      //         // Show button
+      //         scrollToTopBtn.classList.add("showBtn");
+      //       } else {
+      //         // Hide button
+      //         scrollToTopBtn.classList.remove("showBtn");
+      //       }
+      //     });
+      //   }
+
+      //   function scrollToTop() {
+      //     rootElement.scrollTo({
+      //       top: 0,
+      //       behavior: "smooth"
+      //     });
+      //   }
+      //   scrollToTopBtn.addEventListener("click", scrollToTop);
+
+      //   // Next we instantiate the observer with the function we created above. This takes an optional configuration
+      //   // object that we will use in the other examples.
+      //   let observer = new IntersectionObserver(callback);
+      //   // Finally start observing the target element
+      //   observer.observe(target);
+
+
+      var scrollToTopBtn = document.querySelector(".scroll-top");
+      var rootElement = document.documentElement;
+
+      function handleScroll() {
+        // Do something on scroll
+        var scrollTotal = rootElement.scrollHeight - rootElement.clientHeight;
+        if (rootElement.scrollTop / scrollTotal > 0.15) {
+          // Show button
+          scrollToTopBtn.classList.add("showBtn");
+        } else {
+          // Hide button
+          scrollToTopBtn.classList.remove("showBtn");
+        }
+      }
+
+      function scrollToTop() {
+        // Scroll to top logic
+        rootElement.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      }
+      scrollToTopBtn.addEventListener("click", scrollToTop);
+      document.addEventListener("scroll", handleScroll);
+
+
+
+
+    </script>
+</body>
+
+</html>
