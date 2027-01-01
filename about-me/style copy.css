@@ -47,28 +47,28 @@ button {
 
 /* body:after{
  	display:none;
- 	content: url(https://raw.githubusercontent.com/kimhwins/about-me/master/images/twitter-pink.png) url(https://raw.githubusercontent.com/kimhwins/about-me/master/images/linkedin-pink.png) url(https://raw.githubusercontent.com/kimhwins/about-me/master/images/github-pink.png) url(https://raw.githubusercontent.com/kimhwins/about-me/master/images/email-pink.png);
+ 	content: url(images/twitter-pink.png) url(images/linkedin-pink.png) url(images/github-pink.png) url(images/email-pink.png);
 } */
 
 @font-face {
 	font-family: "Kollektif";
-	src: url("/fonts/Kollektif.ttf");
-	src: url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif.woff2') format('woff2'),
-		url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif.woff') format('woff'),
-		url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif.ttf') format('truetype'),
-		url("/fonts/kollektif-webfont.svg") format("svg"),
-		url("/fonts/kollektif-webfont.eot") format("eot");
+	src: url("fonts/Kollektif.ttf");
+	src: url('fonts/Kollektif.woff2') format('woff2'),
+		url('fonts/Kollektif.woff') format('woff'),
+		url('fonts/Kollektif.ttf') format('truetype'),
+		url("fonts/kollektif-webfont.svg") format("svg"),
+		url("fonts/kollektif-webfont.eot") format("eot");
 	font-weight: normal;
 	font-style: normal;
 }
 
 @font-face {
 	font-family: "Kollektif-Bold";
-	src: url("/fonts/Kollektif-Bold.ttf");
-	src: url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/kollektif-bold-webfont.woff2') format('woff2'),
-		url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/kollektif-bold-webfont.woff') format('woff'),
-		url("/fonts/kollektif-bold-webfont.svg") format("svg"),
-		url("/fonts/kollektif-bold-webfont.eot") format("eot");
+	src: url("fonts/Kollektif-Bold.ttf");
+	src: url('fonts/kollektif-bold-webfont.woff2') format('woff2'),
+		url('fonts/kollektif-bold-webfont.woff') format('woff'),
+		url("fonts/kollektif-bold-webfont.svg") format("svg"),
+		url("fonts/kollektif-bold-webfont.eot") format("eot");
 
 	font-weight: normal;
 	font-style: normal;
@@ -76,11 +76,11 @@ button {
 
 @font-face {
 	font-family: "Kollektif-Bold";
-	src: url("/fonts/Kollektif-Bold.ttf");
-	src: url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/kollektif-bold-webfont.woff2') format('woff2'),
-		url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/kollektif-bold-webfont.woff') format('woff'),
-		url("/fonts/kollektif-bold-webfont.svg") format("svg"),
-		url("/fonts/kollektif-bold-webfont.eot") format("eot");
+	src: url("fonts/Kollektif-Bold.ttf");
+	src: url('fonts/kollektif-bold-webfont.woff2') format('woff2'),
+		url('fonts/kollektif-bold-webfont.woff') format('woff'),
+		url("fonts/kollektif-bold-webfont.svg") format("svg"),
+		url("fonts/kollektif-bold-webfont.eot") format("eot");
 
 	font-weight: normal;
 	font-style: normal;
@@ -88,11 +88,11 @@ button {
 
 @font-face {
 	font-family: "Kollektif-BoldItalic";
-	src: url("/fonts/Kollektif-BoldItalic.ttf");
-	src: url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif-BoldItalic.woff2') format('woff2'),
-		url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif-BoldItalic.woff') format('woff'),
-		url("/fonts/Kollektif-BoldItalic.svg") format("svg"),
-		url("/fonts/Kollektif-BoldItalic.eot") format("eot");
+	src: url("fonts/Kollektif-BoldItalic.ttf");
+	src: url('fonts/Kollektif-BoldItalic.woff2') format('woff2'),
+		url('fonts/Kollektif-BoldItalic.woff') format('woff'),
+		url("fonts/Kollektif-BoldItalic.svg") format("svg"),
+		url("fonts/Kollektif-BoldItalic.eot") format("eot");
 
 	font-weight: normal;
 	font-style: normal;
@@ -100,11 +100,11 @@ button {
 
 @font-face {
 	font-family: "Kollektif-Italic";
-	src: url("/fonts/Kollektif-Italic.ttf");
-	src: url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif-Italic.woff2') format('woff2'),
-		url('https://raw.githubusercontent.com/kimhwins/about-me/master/fonts/Kollektif-Italic.woff') format('woff'),
-		url("/fonts/Kollektif-Italic.svg") format("svg"),
-		url("/fonts/Kollektif-Italic.eot") format("eot");
+	src: url("fonts/Kollektif-Italic.ttf");
+	src: url('fonts/Kollektif-Italic.woff2') format('woff2'),
+		url('fonts/Kollektif-Italic.woff') format('woff'),
+		url("fonts/Kollektif-Italic.svg") format("svg"),
+		url("fonts/Kollektif-Italic.eot") format("eot");
 
 	font-weight: normal;
 	font-style: normal;
@@ -493,8 +493,8 @@ li {
 	width: 100%;
 	max-width: 100%;
 	height: 12.25vw;
-	/*    	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/daily%20ui%20banner%20small.png');*/
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/daily-ui-3.png');
+	/*    	background-image: url('images/daily ui banner small.png');*/
+	background-image: url('images/daily-ui-3.png');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -572,7 +572,7 @@ li {
 #daily-ui {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/daily-ui.jpg');
+	background-image: url('images/daily-ui.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -655,7 +655,7 @@ li {
 #league {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/google.jpg');
+	background-image: url('images/google.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -664,7 +664,7 @@ li {
 #iqvia {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/iqvia-6.jpg');
+	background-image: url('images/iqvia-6.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -674,7 +674,7 @@ li {
 	width: 100%;
 	max-width: 100%;
 	height: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/sybil-2.jpg');
+	background-image: url('images/sybil-2.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -683,7 +683,7 @@ li {
 #foodster {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/foodster-3.jpg');
+	background-image: url('images/foodster-3.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -692,7 +692,7 @@ li {
 #steam {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/steam02.png');
+	background-image: url('images/steam02.png');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -701,7 +701,7 @@ li {
 #storia {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/storia.png');
+	background-image: url('images/storia.png');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -722,7 +722,7 @@ li {
 #powerup {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/powerup-2.jpg');
+	background-image: url('images/powerup-2.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -1019,7 +1019,7 @@ li {
 #hackduke {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/hackduke-2.jpg');
+	background-image: url('images/hackduke-2.jpg');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
@@ -1028,7 +1028,7 @@ li {
 #ideate {
 	width: 100%;
 	max-width: 100%;
-	background-image: url('https://raw.githubusercontent.com/kimhwins/about-me/master/images/ideate.png');
+	background-image: url('images/ideate.png');
 	background-repeat: no-repeat;
 	background-position: center;
 	background-size: cover;
